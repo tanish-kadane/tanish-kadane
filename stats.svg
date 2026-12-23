@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370" width="600" height="370">
+<style>text{font-family:ui-monospace,Menlo,Consolas,monospace}
+.s{animation:sh 3s linear infinite}@keyframes sh{to{transform:translateX(620px)}}
+.d{animation:p 1.5s infinite}@keyframes p{50%{opacity:.2}}</style>
+<rect width="600" height="370" rx="20" fill="#070d1a"/>
+<circle class="d" cx="36" cy="38" r="6" fill="#34d399"/>
+<text x="54" y="45" font-size="22" font-weight="700" fill="#f8fafc">5 public projects</text>
+<text x="570" y="45" font-size="15" fill="#64748b" text-anchor="end">updated 23 Dec 2026</text>
+<rect x="30.0" y="84" width="327.2" height="14" fill="#22d3ee"/><rect x="357.2" y="84" width="93.0" height="14" fill="#818cf8"/><rect x="450.2" y="84" width="82.6" height="14" fill="#34d399"/><rect x="532.8" y="84" width="37.2" height="14" fill="#facc15"/><clipPath id="b"><rect x="30" y="84" width="540" height="14"/></clipPath><g clip-path="url(#b)"><rect class="s" x="-60" y="84" width="50" height="14" fill="#fff" opacity=".45"/></g><circle cx="36" cy="126" r="6" fill="#22d3ee"/><text x="52" y="132" font-size="19" fill="#cbd5e1">Python 60.6%</text><circle cx="316" cy="126" r="6" fill="#818cf8"/><text x="332" y="132" font-size="19" fill="#cbd5e1">CSS 17.2%</text><circle cx="36" cy="156" r="6" fill="#34d399"/><text x="52" y="162" font-size="19" fill="#cbd5e1">JavaScript 15.3%</text><circle cx="316" cy="156" r="6" fill="#facc15"/><text x="332" y="162" font-size="19" fill="#cbd5e1">HTML 6.9%</text>
+<text x="30" y="228" font-size="17" fill="#22d3ee">RECENT PUSHES</text><text x="30" y="264" font-size="19" fill="#e2e8f0">&gt; AquaVision_AI-Project</text><text x="570" y="264" font-size="17" fill="#64748b" text-anchor="end">2026-12-23</text><text x="30" y="296" font-size="19" fill="#e2e8f0">&gt; Flappy-Bird</text><text x="570" y="296" font-size="17" fill="#64748b" text-anchor="end">2026-01-12</text><text x="30" y="328" font-size="19" fill="#e2e8f0">&gt; Currency-Calculator</text><text x="570" y="328" font-size="17" fill="#64748b" text-anchor="end">2026-01-05</text>
+</svg>
