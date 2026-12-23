@@ -7,6 +7,8 @@
 
 Computer Science & AIML student focused on software development — building practical applications, computer vision prototypes, and interactive web tools.
 
+Interactive portfolio: [tanish-kadane.github.io](https://tanish-kadane.github.io)
+
 ### Stack
 
 <img src="https://skillicons.dev/icons?i=python,java,opencv,js,html,css,git,github,vscode&perline=9" alt="Python, Java, OpenCV, JavaScript, HTML, CSS, Git, GitHub, VS Code" />
